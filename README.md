@@ -1,12 +1,20 @@
-# HA BMS | Commercial building automation
+# HA BMS | Commercial HVAC Controls
 
-This portfolio follows the work of operating a commercial HVAC plant through Home Assistant. The field controllers, supervisory sequences and operator graphics provide different pieces of the same investigation. On HX-404, for example, a heating call can start the pump while the steam valve remains closed. The operator can follow pump command, motor current, proof delay, valve demand and water temperature to determine which stage the exchanger has reached.
+I work on commercial air handlers, steam-to-water heat exchangers and plant monitoring. I use Home Assistant to bring the field signals an operator needs into one view. This portfolio documents the controls decisions behind those graphics, from pump proof and valve sequencing to alarm timing and point verification.
+
+[Equipment graphics](docs/graphic-gallery.md) · [Sequences of operation](docs/sequences.md) · [Fault diagnostics](docs/field-diagnostics.md) · [Dashboard example](examples/operator-views.yaml)
+
+## Featured project · HX-404 steam-to-water heat exchanger
 
 ![HX-404 operator process graphic showing steam valve, exchanger, pump, water circuits and temperature instruments](assets/hx404.svg)
 
 *HX-404 process graphic from the installed dashboard. This static edition retains the equipment drawing and instrument locations. Dashes mark fields populated at runtime.*
 
-## Explore the system
+**Why is the pump running while the steam valve is closed?** On a heating call, HX-404 starts the pump and holds the valve closed for at least 45 seconds. Once motor current proves and the delay expires, the PI loop can admit steam according to supply-temperature error. At shutdown, the same combination of pump on and valve closed can indicate normal post-run.
+
+The sequence stage determines what the operator should expect. I use the pump command, current proof, valve demand and water temperatures to distinguish startup from shutdown. The [trend study](docs/trend-studies.md) shows which transitions to align.
+
+## Selected engineering work
 
 | Equipment | Engineering question | Open |
 | --- | --- | --- |
