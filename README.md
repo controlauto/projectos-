@@ -1,70 +1,36 @@
-# Building Automation & Controls Engineering — Projects
+# HA BMS | Commercial building operations
 
-A portfolio of commercial HVAC controls, building automation integration, operator dashboards and field diagnostics.
+Home Assistant brings air-handler, heating-water and plant monitoring into one operator interface. Building overviews lead to equipment graphics where operators can compare commands, measured feedback, temperatures and alarm history.
 
-**Core skills:** BACnet/IP & MS/TP · Modbus TCP/RTU · Home Assistant · TEMCO T3 / T3000 ·
-ESPHome / ESP32 · Mitsubishi FX3U / GX Works2 · HVAC sequences of operation ·
-Fault detection and diagnostics · Commissioning · Python automation · SVG / HMI design
+## Sequences of operation
 
-## 1. HA BMS — Commercial HVAC Monitoring and Controls
+The following examples illustrate how to document and interpret BMS behavior. Equipment labels, point names and event narratives in these examples are illustrative.
 
-Home Assistant provides supervisory dashboards for commercial HVAC equipment. The project brings together
-field controller integration, equipment status, alarms and historical trends so operators can troubleshoot
-systems from a single interface.
+| Sequence | Example operating narrative | Evidence to review |
+| --- | --- | --- |
+| Air-handler occupancy | A schedule requests occupied operation. Once the unit is permitted to run, the controller requests the supply fan. The operator follows the transition from request to fan proof and then to temperature response. | Plot occupancy, fan request and proof together. Compare supply temperature and its effective setpoint on a second graph. |
+| Heating-water circulation | A heating call requests circulation. Once circulation permissives are satisfied, the heating valve modulates toward the supply target. During a configured pump post-run the valve may already be closed. | Compare pump command with motor current. A current signal indicates electrical load. Confirm water-side response using supply and return temperatures or available flow instrumentation. |
+| Outdoor reset | A heating-water target rises as outdoor air cools and stays within configured endpoint limits. | Trend outdoor temperature, target and actual supply. A target change followed by a supply response is different from a steady target with falling supply temperature. |
 
-- **Controller integration** — TEMCO T3 / T3000 experience and integration over BACnet and Modbus.
-- **Operator dashboards** — equipment status, interactive SVG graphics, trends and alarm history.
-- **Field diagnostics** — compare operator commands with observed feedback and use trends to investigate
-  equipment behavior.
-- **Commissioning support** — verify point mappings, review sequences and document functional test results.
+## Operator views
 
-### Controls and operator workflow
+| View | What the operator sees | Example investigation |
+| --- | --- | --- |
+| Building overview | Equipment status, active alarms and links to equipment graphics | Open the affected air handler and identify the first signal that changed. |
+| Air-handler graphic | Outdoor, mixed, return and supply temperatures beside damper and coil commands | When supply air misses target, check fan proof and mixed-air temperature before interpreting coil demand. |
+| Heat-exchanger graphic | Pump request, motor current, valve command, supply target and water temperatures | If the pump is on with the valve closed, check the active sequence stage and proof indication. |
+| Tank monitor | Level, signal quality and alarm history | Compare the raw level trace with the alarm's input and persistence rule. |
 
-| Area | Work covered |
-| --- | --- |
-| Field integration | Connect HVAC devices through standard building automation protocols and make their status available to operators. |
-| Operator interface | Provide an overview for daily checks and dedicated views for air handling, heating and central plant equipment. |
-| Troubleshooting | Compare equipment commands with feedback and use historical trends to investigate abnormal behavior. |
-| Commissioning | Review sequences, check point behavior and document functional test results and open items. |
+[Open the example dashboard](examples/operator-views.yaml). It defines three read-only Lovelace views using standard cards and fictional entity IDs. Map the example IDs to local sensors before previewing it in a separate dashboard.
 
-The portfolio covers controller integration, operator graphics and field verification. It uses a general project
-description and omits site-specific configuration.
+## Alarm examples
 
-## 2. Related open-source project — BAS Wire Sheet for TEMCO
+| Condition | Qualification | Operator interpretation |
+| --- | --- | --- |
+| Fan proof mismatch | A run command persists beyond the configured start allowance while valid proof remains off. | Compare the command, proof and independent feedback at the event time. |
+| Supply temperature deviation | Measured supply remains outside the allowed band during an eligible operating mode. | Review the target, valve demand and entering temperature over the same interval. |
+| High tank level | A valid level exceeds its configured limit for the persistence interval. | Check whether this alarm uses a raw or filtered input and compare it with the local indication. |
+| Communications loss | A required point remains unavailable beyond its data-quality delay. | Record the last valid sample and determine which related points stopped updating. |
+| Commissioning pending | Point scaling or feedback verification is still open. | Track the point as a commissioning item. An invalid sample alone does not establish an equipment fault. |
 
-[BAS Wire Sheet for TEMCO](https://github.com/controlauto/bas-wiresheet) is a standalone Home Assistant integration
-for TEMCO T3 controllers. Its public repository includes visual wire sheets, logic simulation, live point inspection
-and T3000 Control Basic tooling.
-
-## 3. ESPHome / ESP32 field controllers
-
-Embedded HVAC controls projects covering air-handler and heat-exchanger applications.
-
-## 4. Mitsubishi FX3U pump station simulator
-
-A separate ESP32 bench project for testing ladder logic and HMI screens before deployment.
-
-## 5. Dashboard development and validation
-
-Dashboard generation in Python and JavaScript, offline rendering tests and staged validation before deployment.
-
-## 6. Operations tooling
-
-Read-only diagnostics, configuration review and technical work-order documentation.
-
-## 7. Infrastructure
-- Proxmox VE homelab: Home Assistant VM, LXC services, Frigate NVR, Tailscale remote access.
-
-## 8. Weather forecasting dashboard (MQTT + ML) — [`weather-mqtt-forecast/`](weather-mqtt-forecast/)
-- Subscribes to a Home Assistant weather topic over MQTT and logs temperature, dew point, humidity,
-  wind, pressure and UV index (~25k samples).
-- Two scikit-learn **Random Forest** models predict temperature **+1 h and +3 h** ahead from current
-  conditions plus time features. Training notebooks compare them against a decision tree.
-- **Streamlit** dashboard: real vs. predicted temperature, related variables, date-range filter and data table.
-- Connection settings are read from environment variables; no credentials in the repository.
-
----
-
-### Engineering principles
-Read-only by default · verify feedback vs. command · never bypass safeties or interlocks ·
-back up before every change · document what changed and how it was verified.
+**Example event review.** A heating-water supply deviation appears after a scheduled start. Align the schedule transition, pump request, proof, target and supply temperature on one timeline. If proof never establishes, investigate the feedback path and circulation first. If proof establishes and valve demand rises, compare entering and leaving temperatures and verify valve movement in the field.

@@ -1,0 +1,47 @@
+# Illustrative entity IDs. Map each point before using this dashboard.
+title: Building operations
+views:
+  - title: Air handler
+    path: air-handler
+    cards:
+      - type: entities
+        title: Operating status
+        entities:
+          - binary_sensor.example_fan_requested
+          - binary_sensor.example_fan_proven
+      - type: history-graph
+        title: Process history
+        hours_to_show: 6
+        entities:
+          - sensor.example_supply_air_temperature
+          - sensor.example_supply_air_target
+          - sensor.example_mixed_air_temperature
+  - title: Heat exchanger
+    path: heat-exchanger
+    cards:
+      - type: entities
+        title: Operating status
+        entities:
+          - binary_sensor.example_pump_requested
+          - binary_sensor.example_pump_proven
+      - type: history-graph
+        title: Process history
+        hours_to_show: 6
+        entities:
+          - sensor.example_water_supply_temperature
+          - sensor.example_water_supply_target
+          - sensor.example_water_return_temperature
+  - title: Tank monitor
+    path: tank-monitor
+    cards:
+      - type: entities
+        title: Operating status
+        entities:
+          - binary_sensor.example_level_high
+          - binary_sensor.example_level_signal_invalid
+      - type: history-graph
+        title: Process history
+        hours_to_show: 6
+        entities:
+          - sensor.example_tank_level_percent
+          - sensor.example_tank_filtered_level_percent
