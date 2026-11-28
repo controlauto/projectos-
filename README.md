@@ -18,6 +18,18 @@ systems from a single interface.
   equipment behavior.
 - **Commissioning support** — verify point mappings, review sequences and document functional test results.
 
+### Controls and operator workflow
+
+| Area | Work covered |
+| --- | --- |
+| Field integration | Connect HVAC devices through standard building automation protocols and make their status available to operators. |
+| Operator interface | Provide an overview for daily checks and dedicated views for air handling, heating and central plant equipment. |
+| Troubleshooting | Compare equipment commands with feedback and use historical trends to investigate abnormal behavior. |
+| Commissioning | Review sequences, check point behavior and document functional test results and open items. |
+
+The portfolio covers controller integration, operator graphics and field verification. It uses a general project
+description and omits site-specific configuration.
+
 ## 2. Related open-source project — BAS Wire Sheet for TEMCO
 
 [BAS Wire Sheet for TEMCO](https://github.com/controlauto/bas-wiresheet) is a standalone Home Assistant integration
