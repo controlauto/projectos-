@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" id="hx404_pid" class="pidsvg">
+  <style><![CDATA[
+.pidsvg { font-family: Roboto, "Segoe UI", sans-serif; }
+.pidsvg text { font-variant-numeric: tabular-nums; }
+.bg { fill: #0d151d; }
+.title { fill: #e8eef4; font-size: 20px; font-weight: 700; }
+.sub, .lbl { fill: #7d8fa1; font-size: 13px; }
+.lbl.end { text-anchor: end; }
+.arrow { fill: #4b5d70; }
+.flowarr { fill: #9fb0c0; font-size: 16px; font-weight: 800; }   
+
+
+.pipe .base { fill: none; stroke: #222f3b; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; transition: stroke 1.6s ease; }
+.pipe .flow { fill: none; stroke: #e2e8f0; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 3 15; opacity: 0; transition: opacity 1.6s ease; }
+.pipe.water.on .base, .pipe.tubes.on .base { stroke: var(--wc, #38bdf8); }
+.pipe.on .flow { opacity: .45; animation: pidflow 1.4s linear infinite; }
+.pipe.tubes .base { stroke-width: 5; }
+.pipe.tubes.on .base { stroke: url(#g_tubes); }
+.pipe.tubes .flow { stroke-width: 2; stroke: #e2e8f0; }
+.pipe.steam.on .base { stroke: hsl(32,42%,34%); }
+.pipe.steam .flow { stroke: #eadfc8; stroke-dasharray: 6 10; }
+.pipe.steam.on .flow { opacity: .5; animation: pidflow .8s linear infinite; }
+.pipe.cond.on .base { stroke: #4a5a68; }
+.pipe.cond .flow { stroke: #e2e8f0; stroke-dasharray: 2 22; }
+.pipe.cond.on .flow { animation: pidflow 2.6s linear infinite; }
+@keyframes pidflow { to { stroke-dashoffset: -18; } }
+
+
+stop { transition: stop-color 2s ease; }
+.tb0 .pipe.on .base { stroke: hsl(205,30%,36.0%); } stop.tb0 { stop-color: hsl(205,30%,36.0%); }
+.tb1 .pipe.on .base { stroke: hsl(181,31%,36.4%); } stop.tb1 { stop-color: hsl(181,31%,36.4%); }
+.tb2 .pipe.on .base { stroke: hsl(157,32%,36.8%); } stop.tb2 { stop-color: hsl(157,32%,36.8%); }
+.tb3 .pipe.on .base { stroke: hsl(133,33%,37.2%); } stop.tb3 { stop-color: hsl(133,33%,37.2%); }
+.tb4 .pipe.on .base { stroke: hsl(109,34%,37.6%); } stop.tb4 { stop-color: hsl(109,34%,37.6%); }
+.tb5 .pipe.on .base { stroke: hsl(85,35%,38.0%); } stop.tb5 { stop-color: hsl(85,35%,38.0%); }
+.tb6 .pipe.on .base { stroke: hsl(61,36%,38.4%); } stop.tb6 { stop-color: hsl(61,36%,38.4%); }
+.tb7 .pipe.on .base { stroke: hsl(37,37%,38.8%); } stop.tb7 { stop-color: hsl(37,37%,38.8%); }
+.tb8 .pipe.on .base { stroke: hsl(13,38%,39.2%); } stop.tb8 { stop-color: hsl(13,38%,39.2%); }
+stop.tbx { stop-color: #3a4855; }
+.hx .steamfill.s0 { fill-opacity: .04; } .hx .steamfill.s1 { fill-opacity: .08; } .hx .steamfill.s2 { fill-opacity: .12; }
+.hx .steamfill.s3 { fill-opacity: .16; } .hx .steamfill.s4 { fill-opacity: .21; } .hx .steamfill.s5 { fill-opacity: .26; }
+
+
+.cv path, .cv line { fill: #0d151d; stroke: #7d8fa1; stroke-width: 2; }
+.cv .cvf { fill: #7d8fa1; }
+.trap rect { fill: #0d151d; stroke: #7d8fa1; stroke-width: 2; }
+.trap text { fill: #9fb0c0; font-size: 13px; text-anchor: middle; font-weight: 700; }
+.valve .vbody { fill: #1b2733; stroke: #cbd5e1; stroke-width: 2; stroke-linejoin: round; transition: fill .8s; }
+.valve .stem { stroke: #cbd5e1; stroke-width: 2.5; }
+.valve .act { fill: #1b2733; stroke: #cbd5e1; stroke-width: 2; }
+.valve.open .vbody { fill: hsl(32,45%,42%); }
+.valve.open .act { animation: pidpulse 2s ease-in-out infinite; }
+.vpos { fill: #e8eef4; font-size: 20px; font-weight: 700; }
+.valve.open .vpos { fill: #d9b77e; }
+.vmode { fill: #7d8fa1; font-size: 12px; font-weight: 700; letter-spacing: .06em; }
+.vmode.man { fill: #fbbf24; }
+
+
+.hx .shell { fill: #16212c; stroke: #3a4d60; stroke-width: 2.5; }
+.hx .head { fill: none; stroke: #3a4d60; stroke-width: 2.5; }
+.hx .steamfill { fill: hsl(32,45%,42%); transition: fill-opacity 2s ease; }
+.etag { fill: #e8eef4; font-size: 16px; font-weight: 700; text-anchor: middle; }
+.dt { fill: #a5b4c3; font-size: 14px; font-weight: 600; text-anchor: middle; }
+
+
+.pump .shadow { fill: #000; opacity: .35; }
+.pump .flange { fill: url(#g_metal); stroke: #8aa2b3; stroke-width: 1; }
+.pump .bolt, .pump .drain { fill: #c3d2dc; }
+.pump .volute { fill: url(#g_cast); stroke: #6f8899; stroke-width: 2; stroke-linejoin: round; transition: stroke .6s; }
+.pump .vhi { fill: none; stroke: #a9bfcd; stroke-width: 1.6; opacity: .45; stroke-linecap: round; }
+.pump .foot { fill: #2b3b49; stroke: #6f8899; stroke-width: 1; }
+.pump .window { fill: url(#g_window); stroke: #8aa2b3; stroke-width: 2; }
+.pump .imp path { fill: #5b7385; stroke: #0b1a24; stroke-width: .8; }
+.pump .imp .hub { fill: #9fb4c3; stroke: #e2ecf2; stroke-width: 1; }
+.pump .imp { transform-box: fill-box; transform-origin: center; }
+.pump .lantern { fill: url(#g_cast); stroke: #6f8899; stroke-width: 1.5; stroke-linejoin: round; }
+.pump .lwin { fill: #08141c; stroke: #4b5d70; stroke-width: 1; }
+.pump .shaft { stroke: #d6e2ea; stroke-width: 4; stroke-dasharray: 3 3; }
+.pump .motor { fill: url(#g_metalv); stroke: #6f8899; stroke-width: 2; transition: stroke .6s; }
+.pump .fins line { stroke: #1f2c37; stroke-width: 1.8; opacity: .7; }
+.pump .base { fill: #24323e; stroke: #6f8899; stroke-width: 1.2; }
+.pump .frame { fill: url(#g_cast); stroke: #6f8899; stroke-width: 1.5; }
+.pump .guard { fill: #b45309; stroke: #f59e0b; stroke-width: 1.5; opacity: .9; }
+.pump .gslots line { stroke: #3b1d06; stroke-width: 2.4; stroke-linecap: round; }
+.pump .bell { fill: #3a4f60; stroke: #7d96a8; stroke-width: .8; }
+.pump .mband { fill: #3a4f60; }
+.pump .tbox { fill: #34495a; stroke: #7d96a8; stroke-width: 1; }
+.pump .plate { fill: #c9d6df; opacity: .85; }
+.pump .fancov { fill: #2e4050; stroke: #7d96a8; stroke-width: 1.5; }
+.pump .slots line { stroke: #0b141b; stroke-width: 2.2; stroke-linecap: round; }
+.pump .led { fill: #4b5d70; }
+.ptag { fill: #e8eef4; font-size: 16px; font-weight: 700; text-anchor: middle; }
+.pamp { fill: #8494a5; font-size: 12px; font-weight: 600; }
+.pump.run .pamp { fill: #a7f3d0; }
+.prole { fill: #a78bfa; font-size: 12px; font-weight: 700; letter-spacing: .06em; }
+.pstat { fill: #7d8fa1; font-size: 13px; font-weight: 600; text-anchor: middle; }
+.pump.run .volute, .pump.run .motor { stroke: #34d399; filter: drop-shadow(0 0 5px #34d39988); }
+.pump.run .imp path { fill: #6ee7b7; }
+.pump.run .imp { animation: pidspin .7s linear infinite; }
+.pump.run .shaft { animation: pidshaft .2s linear infinite; }
+.pump.run .guard { filter: drop-shadow(0 0 3px #f59e0b88); }
+.pump.run .led { fill: #34d399; filter: drop-shadow(0 0 4px #34d399); }
+.pump.run .pstat { fill: #34d399; }
+.pump.wait .volute, .pump.wait .motor { stroke: #fbbf24; }
+.pump.wait .imp { animation: pidspin 2.4s linear infinite; }
+.pump.wait .led { fill: #fbbf24; animation: pidblink 1s steps(2) infinite; }
+.pump.wait .pstat { fill: #fbbf24; }
+.pump.fail .volute, .pump.fail .motor { stroke: #f87171; animation: pidblink 1s steps(2) infinite; }
+.pump.fail .imp path { fill: #7f1d1d; }
+.pump.fail .led { fill: #f87171; }
+.pump.fail .pstat { fill: #f87171; }
+@keyframes pidshaft { to { stroke-dashoffset: -4; } }
+@keyframes pidspin { to { transform: rotate(360deg); } }
+
+
+.inst circle { fill: #0f1a24; stroke: #9fb0c0; stroke-width: 2; }
+.inst line { stroke: #9fb0c0; stroke-width: 1.5; }
+.itag, .inum { fill: #e8eef4; font-size: 12px; font-weight: 700; text-anchor: middle; }
+.inum { font-size: 11px; fill: #a5b4c3; }
+.inst.alarm circle { stroke: #f87171; fill: #3b1219; animation: pidblink 1s steps(2) infinite; }
+.inst.fault circle { stroke: #fbbf24; fill: #33270c; }
+.sig { fill: none; stroke: #6b7f93; stroke-width: 1.5; stroke-dasharray: 5 4; }
+.vbox rect { fill: #0b131b; stroke: #243445; }
+.vlbl { fill: #7d8fa1; font-size: 12px; }
+.vval { fill: #e8eef4; font-size: 19px; font-weight: 700; }
+
+
+.status rect { fill: #0b131b; stroke: #243445; stroke-width: 1.5; }
+.stxt { fill: #e8eef4; font-size: 15px; font-weight: 700; letter-spacing: .03em; }
+.status .sled { fill: #64748b; }
+.status.ok .sled { fill: #34d399; animation: pidpulse 2s ease-in-out infinite; }
+.status.ok rect { stroke: #34d39966; }
+.status.warn .sled { fill: #fbbf24; animation: pidblink 1s steps(2) infinite; }
+.status.warn rect { stroke: #fbbf2466; }
+.status.bad .sled { fill: #f87171; animation: pidblink .8s steps(2) infinite; }
+.status.bad rect { stroke: #f87171; }
+.banner { display: none; }
+.banner.on { display: inline; animation: pidblink 1.2s steps(2) infinite; }
+.banner rect { fill: #7f1d1d; stroke: #f87171; stroke-width: 2; }
+.banner text { fill: #fee2e2; font-size: 17px; font-weight: 800; text-anchor: middle; letter-spacing: .05em; }
+@keyframes pidblink { 50% { opacity: .25; } }
+@keyframes pidpulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+
+
+.legend text { fill: #8494a5; font-size: 12px; font-weight: 600; }
+.lg-w { stroke: hsl(205,30%,34%); stroke-width: 6; stroke-linecap: round; }
+.lg-s { stroke: hsl(32,42%,38%); stroke-width: 6; stroke-linecap: round; }
+.lg-run { fill: #34d399; } .lg-wait { fill: #fbbf24; } .lg-fail { fill: #f87171; }
+
+
+.pidsvg [id^="pipe_"], .pidsvg .pump, .pidsvg .valve, .pidsvg .inst, .pidsvg .vval, .pidsvg .status { cursor: pointer; }
+]]></style>
+  <defs>
+    <linearGradient id="g_tubes" gradientUnits="userSpaceOnUse" x1="584" y1="0" x2="836" y2="0">
+      <stop id="g_ret" class="tbx" offset="0"/><stop id="g_sup" class="tbx" offset="1"/></linearGradient>
+    <linearGradient id="g_metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2b3b49"/><stop offset=".35" stop-color="#5f7a8e"/><stop offset=".55" stop-color="#7d96a8"/><stop offset="1" stop-color="#263441"/></linearGradient>
+    <linearGradient id="g_cast" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#3f5566"/><stop offset=".5" stop-color="#2c3d4b"/><stop offset="1" stop-color="#1c2833"/></linearGradient>
+    <linearGradient id="g_metalv" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#2b3b49"/><stop offset=".3" stop-color="#6d879a"/><stop offset=".5" stop-color="#86a0b2"/><stop offset="1" stop-color="#1f2c37"/></linearGradient>
+    <radialGradient id="g_window" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#16303f"/><stop offset="1" stop-color="#08141c"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#132030" stroke-width="1"/></pattern>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="640"/>
+  <rect x="0" y="0" width="1200" height="640" fill="url(#grid)" opacity=".55"/>
+  <text class="title" x="28" y="42">HX-404 · Steam to Hot-Water Heat Exchanger</text>
+  <text class="sub" x="28" y="64">Building 400 · DA Temco · HA PI control · P&amp;ID · static drawing</text>
+  <g id="status_box" class="status idle"><rect x="868" y="22" width="304" height="46" rx="23"/>
+    <circle class="sled" cx="894" cy="45" r="7"/><text id="status_txt" class="stxt" x="912" y="51">—</text></g>
+  <g id="alarm_banner" class="banner"><rect x="478" y="22" width="364" height="46" rx="10"/>
+    <text x="660" y="51">⚠ HX-404 ALARM ACTIVE</text></g>
+  <text class="lbl" x="28" y="306">HWR from building <tspan class="flowarr">→</tspan></text>
+  <text class="lbl end" x="1172" y="306">HWS to building <tspan class="flowarr">→</tspan></text>
+  <text class="lbl end" x="1172" y="586"><tspan class="flowarr">←</tspan> Steam supply</text>
+  <text class="lbl" x="28" y="586"><tspan class="flowarr">←</tspan> Condensate return</text>
+  <g id="pipe_cond" class="pipe cond off"><path class="base" d="M554 388 V600 H40"/><path class="flow" d="M554 388 V600 H40"/></g>
+  <g id="pipe_steam" class="pipe steam off"><path class="base" d="M1160 600 H760 M760 600 V516 M760 464 V410"/><path class="flow" d="M1160 600 H760 M760 600 V516 M760 464 V410"/></g>
+  <g id="wret" class="tbx"><g id="pipe_ret_in" class="pipe water off"><path class="base" d="M40 320 H230"/><path class="flow" d="M40 320 H230"/></g><g id="pipe_p1" class="pipe water off"><path class="base" d="M230 320 H276 M306 274 V256 H490 V320"/><path class="flow" d="M230 320 H276 M306 274 V256 H490 V320"/></g><g id="pipe_hx_in" class="pipe water off"><path class="base" d="M490 320 H560"/><path class="flow" d="M490 320 H560"/></g></g>
+  <g id="wsup" class="tbx"><g id="pipe_sup" class="pipe water off"><path class="base" d="M860 320 H1160"/><path class="flow" d="M860 320 H1160"/></g></g>
+  
+  <g class="cv"><path d="M240 310 L264 330 V310 L240 330 Z"/><line x1="252" y1="320" x2="252" y2="302"/><line x1="244" y1="302" x2="260" y2="302"/></g><g class="cv"><path d="M406 245 L420 256 L406 267 Z" class="cvf"/><path d="M434 245 L420 256 L434 267 Z"/></g>
+  <g class="trap"><rect x="452" y="588" width="30" height="24" rx="4"/><text x="467" y="605">T</text></g>
+  <g id="hx_body" class="hx">
+    <rect class="shell" x="560" y="240" width="300" height="170" rx="22"/>
+    <rect id="hx_shell" class="steamfill s0" x="572" y="252" width="276" height="146" rx="16"/>
+    <path class="head" d="M560 262 H548 V388 H560 M860 262 H872 V388 H860"/>
+    <g id="hx_tubes" class="pipe tubes off"><path class="base" d="M584 272 H836 M584 296 H836 M584 320 H836 M584 344 H836 M584 368 H836"/><path class="flow" d="M584 272 H836 M584 296 H836 M584 320 H836 M584 344 H836 M584 368 H836"/></g>
+  </g>
+  <text class="etag" x="710" y="226">E-404 · HX-404</text>
+  <text id="dt_val" class="dt" x="710" y="440">ΔT —</text>
+  
+  <g id="pump1" class="pump stop" transform="translate(306 320)">
+    <ellipse class="shadow" cx="66" cy="41" rx="96" ry="5"/>
+    
+    <rect class="base" x="-24" y="30" width="186" height="8" rx="2"/><circle class="bolt" cx="-16" cy="33.5" r="1.5"/><circle class="bolt" cx="40" cy="33.5" r="1.5"/><circle class="bolt" cx="92" cy="33.5" r="1.5"/><circle class="bolt" cx="148" cy="33.5" r="1.5"/>
+    
+    <rect class="volute" x="-10" y="-46" width="20" height="26"/>
+    <rect class="flange" x="-15" y="-51" width="30" height="6" rx="1.5"/>
+    <circle class="bolt" cx="-10" cy="-48" r="1.3"/><circle class="bolt" cx="10" cy="-48" r="1.3"/>
+    <rect class="flange" x="-32" y="-14" width="6" height="28" rx="1.5"/>
+    <circle class="bolt" cx="-29" cy="-9" r="1.3"/><circle class="bolt" cx="-29" cy="9" r="1.3"/>
+    <path class="volute" d="M-26 -6 H-22 C-20 -19 -11 -27 0 -27 C15 -27 27 -15 27 0 C27 16 15 27 0 27 C-11 27 -20 19 -22 6 H-26 Z"/>
+    <path class="vhi" d="M-17 -18 C-10 -24 8 -25 17 -18"/>
+    <rect class="foot" x="-13" y="24" width="26" height="6" rx="1"/>
+    <circle class="window" r="17.5"/>
+    <g class="imp"><path transform="rotate(0)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><path transform="rotate(51)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><path transform="rotate(102)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><path transform="rotate(153)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><path transform="rotate(204)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><path transform="rotate(255)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><path transform="rotate(306)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><path transform="rotate(357)" d="M1.5 -3.5 Q3 -10 -3 -14.5 L0.5 -15.5 Q7.5 -10 5.5 -3 Z"/><circle class="hub" r="4"/></g>
+    
+    <path class="frame" d="M25 -11 H56 V11 H25 Z"/>
+    <rect class="foot" x="34" y="11" width="14" height="19" rx="1"/>
+    <rect class="guard" x="56" y="-14" width="22" height="28" rx="4"/>
+    <g class="gslots"><line x1="61" y1="-10" x2="61" y2="10"/><line x1="66" y1="-10" x2="66" y2="10"/><line x1="71" y1="-10" x2="71" y2="10"/></g>
+    
+    <rect class="foot" x="88" y="22" width="12" height="8" rx="1"/><rect class="foot" x="122" y="22" width="12" height="8" rx="1"/>
+    <rect class="motor" x="78" y="-23" width="62" height="46" rx="7"/>
+    <g class="fins"><line x1="86" y1="-19" x2="86" y2="19"/><line x1="91" y1="-19" x2="91" y2="19"/><line x1="96" y1="-19" x2="96" y2="19"/><line x1="101" y1="-19" x2="101" y2="19"/><line x1="106" y1="-19" x2="106" y2="19"/><line x1="111" y1="-19" x2="111" y2="19"/><line x1="116" y1="-19" x2="116" y2="19"/><line x1="121" y1="-19" x2="121" y2="19"/><line x1="126" y1="-19" x2="126" y2="19"/><line x1="131" y1="-19" x2="131" y2="19"/></g>
+    <rect class="bell" x="78" y="-21" width="6" height="42" rx="2"/><rect class="bell" x="134" y="-21" width="6" height="42" rx="2"/>
+    <rect class="plate" x="100" y="-7" width="18" height="11" rx="1"/>
+    <rect class="tbox" x="99" y="-34" width="20" height="12" rx="2"/>
+    <circle class="led" cx="109" cy="-28" r="3.2"/>
+    <path class="fancov" d="M140 -19 H150 Q158 -19 158 -11 V11 Q158 19 150 19 H140 Z"/>
+    <g class="slots"><line x1="144" y1="-12" x2="153" y2="-12"/><line x1="144" y1="-6" x2="153" y2="-6"/><line x1="144" y1="0" x2="153" y2="0"/><line x1="144" y1="6" x2="153" y2="6"/><line x1="144" y1="12" x2="153" y2="12"/></g>
+    
+    <text class="ptag" x="-24" y="60" style="text-anchor:start">P-1</text>
+    <text id="p1_role" class="prole" x="10" y="60">—</text>
+    <text id="p1_status" class="pstat" x="54" y="60" style="text-anchor:start">—</text>
+    <text id="p1_amps" class="pamp" x="-24" y="78">—</text>
+  </g>
+  
+  <g id="tv0" class="valve shut">
+    <path class="vbody" d="M744 464 L776 464 L760 490 Z M744 516 L776 516 L760 490 Z"/>
+    <line class="stem" x1="760" y1="490" x2="800" y2="490"/>
+    <path class="act" d="M800 468 A22 22 0 0 1 800 512 Z"/>
+    <text class="ptag" x="842" y="482" style="text-anchor:start">TV-404</text>
+    <text id="tv0_val" class="vpos" x="842" y="506" style="text-anchor:start">—</text>
+    <text id="tv0_mode" class="vmode" x="842" y="526" style="text-anchor:start">—</text>
+  </g>
+  <path class="sig" d="M110 320 V359"/>
+  <g id="tt_ret" class="inst"><circle cx="110" cy="385" r="26"/><line x1="84" y1="385" x2="136" y2="385"/><text class="itag" x="110" y="379">TT</text><text class="inum" x="110" y="402">404R</text></g><g class="vbox"><rect x="44" y="420" width="132" height="46" rx="8"/><text class="vlbl" x="56" y="437">Return temp</text><text id="tt_r_val" class="vval" x="56" y="458">—</text></g>
+  <path class="sig" d="M1010 320 V359"/><path class="sig" d="M1010 411 V444"/><path class="sig" d="M1010 496 V548 H811 M811 548 V512"/>
+  <g id="tt_sup" class="inst"><circle cx="1010" cy="385" r="26"/><line x1="984" y1="385" x2="1036" y2="385"/><text class="itag" x="1010" y="379">TT</text><text class="inum" x="1010" y="402">404S</text></g><g class="vbox"><rect x="1048" y="362" width="132" height="46" rx="8"/><text class="vlbl" x="1060" y="379">Supply temp</text><text id="tt_s_val" class="vval" x="1060" y="400">—</text></g>
+  <g id="tic" class="inst"><circle cx="1010" cy="470" r="26"/><line x1="984" y1="470" x2="1036" y2="470"/><text class="itag" x="1010" y="464">TIC</text><text class="inum" x="1010" y="487">404</text></g><g class="vbox"><rect x="1048" y="447" width="132" height="46" rx="8"/><text class="vlbl" x="1060" y="464">Setpoint</text><text id="sp_val" class="vval" x="1060" y="485">—</text></g>
+  
+  <path class="sig" d="M988 150 H916 V470 H984"/>
+  <g id="tt_oat" class="inst"><circle cx="1014" cy="150" r="26"/><line x1="988" y1="150" x2="1040" y2="150"/><text class="itag" x="1014" y="144">TT</text><text class="inum" x="1014" y="167">OAT</text></g><g class="vbox"><rect x="1040" y="175" width="132" height="46" rx="8"/><text class="vlbl" x="1052" y="192">Outdoor air</text><text id="oat_val" class="vval" x="1052" y="213">—</text></g>
+  <text class="lbl" x="1040" y="118">Outdoor reset input</text>
+  <g class="legend" transform="translate(30 548)">
+    <line class="lg-w" x1="0" y1="0" x2="26" y2="0"/><text x="34" y="5">Water (cool → hot)</text>
+    <line class="lg-s" x1="170" y1="0" x2="196" y2="0"/><text x="204" y="5">Steam</text>
+    <circle class="lg-run" cx="270" cy="0" r="6"/><text x="282" y="5">Running</text>
+    <circle class="lg-wait" cx="360" cy="0" r="6"/><text x="372" y="5">Starting</text>
+    <circle class="lg-fail" cx="446" cy="0" r="6"/><text x="458" y="5">Fault</text>
+  </g>
+</svg>

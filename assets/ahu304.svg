@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" id="ahu304_pid" class="ahusvg">
+  <style><![CDATA[
+.ahusvg { font-family: Roboto, "Segoe UI", sans-serif; }
+.ahusvg text { font-variant-numeric: tabular-nums; }
+.bg { fill: #0d151d; }
+.title { fill: #e8eef4; font-size: 20px; font-weight: 700; }
+.sub { fill: #7d8fa1; font-size: 13px; }
+.lbl { fill: #cbd5e1; font-size: 15px; font-weight: 800; letter-spacing: .06em; }
+.lbls { fill: #7d8fa1; font-size: 12px; }
+.casing { fill: #0f1922; stroke: #34485c; stroke-width: 2.5; }
+.cast { fill: #4b5d70; font-size: 12px; font-weight: 800; letter-spacing: .1em; }
+.zone rect { fill: #101b25; stroke: #2c3e50; stroke-width: 2; }
+.zt { fill: #8494a5; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-anchor: middle; text-transform: uppercase; }
+.zval { fill: #e8eef4; font-size: 19px; font-weight: 700; text-anchor: middle; }
+.sp { fill: #a78bfa !important; }
+
+
+.duct .under { fill: none; stroke: #18232e; stroke-linecap: butt; stroke-linejoin: miter; transition: opacity 1.6s ease; }
+.duct.on .under { opacity: 0; }
+.duct .under, .duct .base, .eafade { shape-rendering: crispEdges; }      
+.duct .base { fill: none; stroke: #2f3d4a; stroke-linecap: butt; stroke-linejoin: miter; opacity: 0; transition: opacity 1.6s ease; }
+#d_oa .base, #d_mx .base, #d_sa .base { stroke: url(#gm); }
+#d_ra .base, #d_ea .base { stroke: url(#gr); }
+#d_rc .base { stroke: url(#grc); }
+#d_hd .base, #d_cd .base { stroke: url(#gs); }
+.duct.on .base { opacity: 1; }
+.eafade { fill: none; stroke: url(#gea); stroke-linecap: butt; opacity: 0; transition: opacity 1.6s ease; }
+.eafade.on { opacity: 1; }
+.duct .flow { fill: none; stroke: #e2e8f0; stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 10 26; opacity: 0; transition: opacity 1.6s ease; }
+.duct.on .flow { opacity: .32; animation: ahuflow 1.8s linear infinite; }
+stop { transition: stop-color 2s ease; }
+stop.ab { stop-color: #2f3d4a; }
+stop.a0 { stop-color: hsl(205,30%,30.0%); }
+stop.a1 { stop-color: hsl(181,31%,30.4%); }
+stop.a2 { stop-color: hsl(157,32%,30.8%); }
+stop.a3 { stop-color: hsl(133,33%,31.2%); }
+stop.a4 { stop-color: hsl(109,34%,31.6%); }
+stop.a5 { stop-color: hsl(85,35%,32.0%); }
+stop.a6 { stop-color: hsl(61,36%,32.4%); }
+stop.a7 { stop-color: hsl(37,37%,32.8%); }
+stop.a8 { stop-color: hsl(13,38%,33.2%); }
+@keyframes ahuflow { to { stroke-dashoffset: -36; } }
+
+
+.dfr { fill: none; stroke: #9fb0c0; stroke-width: 2; }
+.dmp .bl { stroke: #e2e8f0; stroke-width: 3.5; stroke-linecap: round; transform-box: fill-box; transform-origin: center; transition: transform 1.2s; }
+.dmp.d0 .bl { transform: rotate(0deg); } .dmp.d1 .bl { transform: rotate(22deg); } .dmp.d2 .bl { transform: rotate(45deg); }
+.dmp.d3 .bl { transform: rotate(67deg); } .dmp.d4 .bl { transform: rotate(90deg); }
+.dl { fill: #8494a5; font-size: 12px; font-weight: 600; }
+.dv { fill: #e8eef4; font-size: 14px; font-weight: 700; }
+
+
+.fbody { fill: #182633; stroke: #9fb0c0; stroke-width: 2; }
+.pleat { fill: none; stroke: #cbd5e1; stroke-width: 1.6; }
+.filt.dirty .fbody { stroke: #fbbf24; fill: #3a2d0c; animation: ahublink 1s steps(2) infinite; }
+.cbody { fill: #16222e; stroke: #8aa2b3; stroke-width: 2; transition: fill .8s, stroke .8s; }
+.coil .tube { stroke: #4b5d70; stroke-width: 2.4; }
+.coil .zig { fill: none; stroke: #64748b; stroke-width: 1.4; }
+.coil.heat.on .cbody { fill: #3b1a0e; stroke: #f97316; filter: drop-shadow(0 0 6px #f9731688); }
+.coil.heat.on .tube { stroke: #fb923c; animation: ahupulse 1.6s ease-in-out infinite; } .coil.heat.on .zig { stroke: #fdba74; }
+.coil.cool.on .cbody { fill: #0c2235; stroke: #38bdf8; filter: drop-shadow(0 0 6px #38bdf888); }
+.coil.cool.on .tube { stroke: #7dd3fc; animation: ahupulse 1.6s ease-in-out infinite; } .coil.cool.on .zig { stroke: #bae6fd; }
+.ctag { fill: #e8eef4; font-size: 13px; font-weight: 800; text-anchor: middle; }
+.cval { fill: #cbd5e1; font-size: 14px; font-weight: 700; text-anchor: middle; }
+.csub { fill: #7d8fa1; font-size: 11px; font-weight: 600; text-anchor: middle; }
+
+
+.fan .shadow { fill: #000; opacity: .35; }
+.fan .base { fill: #24323e; stroke: #6f8899; stroke-width: 1.2; }
+.fan .spring { fill: none; stroke: #9fb0c0; stroke-width: 2; stroke-linejoin: round; }
+.fan .motor { fill: url(#g_metalv); stroke: #6f8899; stroke-width: 2; transition: stroke .6s; }
+.fan .mfins line { stroke: #1f2c37; stroke-width: 1.8; opacity: .7; }
+.fan .mbell { fill: #3a4f60; stroke: #7d96a8; stroke-width: .8; }
+.fan .tbox { fill: #34495a; stroke: #7d96a8; stroke-width: 1; }
+.fan .mfoot, .fan .leg { stroke: #6f8899; stroke-width: 6; }
+.fan .hous { fill: url(#g_sheet); stroke: #8aa2b3; stroke-width: 4; stroke-linejoin: round; transition: stroke .6s; }
+.fan .outlet { fill: url(#g_sheet); stroke: #9eb5c3; stroke-width: 2.5; stroke-linejoin: round; }
+.fan .flange { fill: url(#g_metal); stroke: #8aa2b3; stroke-width: 1; }
+.fan .hshade { fill: none; stroke: #476a80; stroke-width: 7; opacity: .7; }
+.fan .hhi { fill: none; stroke: #d4e5ef; stroke-width: 3; opacity: .5; }
+.fan .ring { fill: #08151f; stroke: #6e899c; stroke-width: 5; }
+.fan .ring2 { fill: #142b3c; stroke: #b0c2cf; stroke-width: 1.7; }
+.fan .eye { fill: #081823; stroke: #36576b; stroke-width: 2; }
+.fan .bolt { fill: #c0d1db; stroke: #263f52; stroke-width: .8; }
+.fan .wheel { transform-box: fill-box; transform-origin: center; }
+.fan .wheel .shroud { fill: #183b4d; stroke: #66899c; stroke-width: 2; }
+.fan .wheel path { fill: #748fa0; stroke: #0b2535; stroke-width: 1; }
+.fan .wheel .hub { fill: #94adbe; stroke: #d6e3ea; stroke-width: 2; }
+.fan .wheel .hub2 { fill: #314c60; stroke: #d5e7f0; stroke-width: 1.2; }
+.fan .belt { stroke: #d97706; stroke-width: 12; stroke-linecap: round; }
+.fan .pulley { fill: #b45309; stroke: #fbbf24; stroke-width: 1.5; }
+.fan .plate { fill: #c9d6df; opacity: .8; }
+.fan .led { fill: #4b5d70; }
+.ftag { fill: #e8eef4; font-size: 13px; font-weight: 800; text-anchor: middle; }
+.fst { fill: #7d8fa1; font-size: 12px; font-weight: 700; text-anchor: middle; letter-spacing: .04em; }
+.finfo { fill: #a5b4c3; font-size: 12px; font-weight: 600; text-anchor: middle; }
+.fan.run .hous, .fan.run .motor { stroke: #34d399; filter: drop-shadow(0 0 6px #34d39977); }
+.fan.run .wheel { animation: ahuspin .55s linear infinite; } .fan.run .wheel path { fill: #62bad6; } .fan.run .wheel .shroud { stroke: #5ecbea; }
+.fan.run .led { fill: #34d399; filter: drop-shadow(0 0 4px #34d399); } .fan.run .fst { fill: #34d399; }
+
+.fan.unk .hous { stroke: #94a3b8; } .fan.unk .wheel { animation: ahuspin 2.2s linear infinite; }
+.fan.wait .hous, .fan.wait .motor { stroke: #fbbf24; } .fan.wait .wheel { animation: ahuspin 2.4s linear infinite; }
+.fan.wait .led { fill: #fbbf24; animation: ahublink 1s steps(2) infinite; } .fan.wait .fst { fill: #fbbf24; }
+.fan.fail .hous, .fan.fail .motor { stroke: #f87171; animation: ahublink 1s steps(2) infinite; } .fan.fail .led { fill: #f87171; }
+.fan.fail .wheel path { fill: #7f1d1d; } .fan.fail .fst { fill: #f87171; }
+@keyframes ahuspin { to { transform: rotate(360deg); } }
+
+
+.inst circle { fill: #0f1a24; stroke: #9fb0c0; stroke-width: 2; }
+.inst line { stroke: #9fb0c0; stroke-width: 1.5; }
+.inst.fault circle { stroke: #fbbf24; fill: #33270c; }
+.itag, .inum { fill: #e8eef4; font-size: 11px; font-weight: 700; text-anchor: middle; }
+.inum { fill: #a5b4c3; font-size: 10px; }
+.sig { fill: none; stroke: #6b7f93; stroke-width: 1.5; stroke-dasharray: 5 4; }
+.vbox rect { fill: #0b131b; stroke: #243445; }
+.vlbl { fill: #7d8fa1; font-size: 12px; }
+.vval { fill: #e8eef4; font-size: 18px; font-weight: 700; }
+.vsub { fill: #67e8f9; font-size: 12px; font-weight: 600; }
+
+
+.status rect { fill: #0b131b; stroke: #243445; stroke-width: 1.5; }
+.stxt { fill: #e8eef4; font-size: 15px; font-weight: 700; letter-spacing: .03em; }
+.status .sled { fill: #64748b; }
+.status.ok .sled { fill: #34d399; animation: ahupulse 2s ease-in-out infinite; } .status.ok rect { stroke: #34d39966; }
+.status.warn .sled { fill: #fbbf24; animation: ahublink 1s steps(2) infinite; } .status.warn rect { stroke: #fbbf2466; }
+.status.bad .sled { fill: #f87171; animation: ahublink .8s steps(2) infinite; } .status.bad rect { stroke: #f87171; }
+.banner { display: none; } .banner.on { display: inline; animation: ahublink 1.2s steps(2) infinite; }
+.banner rect { fill: #7f1d1d; stroke: #f87171; stroke-width: 2; }
+.banner text { fill: #fee2e2; font-size: 17px; font-weight: 800; text-anchor: middle; letter-spacing: .05em; }
+.badge rect { fill: #052e2b; stroke: #2dd4bf; } .badge text { fill: #5eead4; font-size: 11.5px; font-weight: 800; text-anchor: middle; letter-spacing: .06em; }
+.badge.ovr rect { fill: #3a2d0c; stroke: #fbbf24; } .badge.ovr text { fill: #fcd34d; }
+.badge.hide { display: none; }
+@keyframes ahublink { 50% { opacity: .3; } }
+@keyframes ahupulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+.legend text { fill: #8494a5; font-size: 12px; font-weight: 600; }
+.lg-c { stroke: hsl(205,30%,30%); stroke-width: 8; } .lg-h { stroke: hsl(13,38%,33%); stroke-width: 8; }
+.lg-run { fill: #34d399; } .lg-cool { fill: #38bdf8; } .lg-heat { fill: #f97316; }
+.ahusvg [id^="d_"], .ahusvg .dmp, .ahusvg .coil, .ahusvg .fan, .ahusvg .inst, .ahusvg .status, .ahusvg .vval, .ahusvg .filt { cursor: pointer; }
+]]></style>
+  <defs>
+    <linearGradient id="g_sheet" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3f5566"/><stop offset=".5" stop-color="#1d2e3c"/><stop offset="1" stop-color="#14212c"/></linearGradient>
+    <linearGradient id="g_metal" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2b3b49"/><stop offset=".45" stop-color="#7d96a8"/><stop offset="1" stop-color="#263441"/></linearGradient>
+    <linearGradient id="g_metalv" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2b3b49"/><stop offset=".3" stop-color="#6d879a"/><stop offset=".5" stop-color="#86a0b2"/><stop offset="1" stop-color="#1f2c37"/></linearGradient>
+    <linearGradient id="gm" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1080" y2="0">
+      <stop id="gm_a" class="ab" offset="0.192"/><stop id="gm_b" class="ab" offset="0.327"/>
+      <stop id="gm_c" class="ab" offset="0.663"/><stop id="gm_d" class="ab" offset="0.769"/></linearGradient>
+    <linearGradient id="grcf" gradientUnits="userSpaceOnUse" x1="0" y1="172" x2="0" y2="282">
+      <stop id="grcf_a" class="ab" offset="0" stop-opacity="1"/><stop id="grcf_b" class="ab" offset="1" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gea" gradientUnits="userSpaceOnUse" x1="308" y1="0" x2="198" y2="0">
+      <stop id="gea_a" class="ab" offset="0" stop-opacity="1"/><stop id="gea_b" class="ab" offset="1" stop-opacity="0"/></linearGradient>
+    <linearGradient id="grc" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="0" y2="360">
+      <stop id="grc_a" class="ab" offset=".15"/><stop id="grc_b" class="ab" offset="1"/></linearGradient>
+    <linearGradient id="gr" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1080" y2="0">
+      <stop id="gr_a" class="ab" offset="0"/><stop id="gr_b" class="ab" offset="1"/></linearGradient>
+    <linearGradient id="gs" gradientUnits="userSpaceOnUse" x1="840" y1="0" x2="1080" y2="0">
+      <stop id="gs_a" class="ab" offset="0"/><stop id="gs_b" class="ab" offset="1"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#132030" stroke-width="1"/></pattern></defs>
+  <rect class="bg" x="0" y="0" width="1200" height="600"/><rect x="0" y="0" width="1200" height="600" fill="url(#grid)" opacity=".55"/>
+  <text class="title" x="28" y="42">AHU-304 · Air Handling Unit</text>
+  <text class="sub" x="28" y="64">Building 300 · T3BB controller · P&amp;ID · static drawing</text>
+  <g id="status_box" class="status idle"><rect x="868" y="22" width="304" height="46" rx="23"/>
+    <circle class="sled" cx="894" cy="45" r="7"/><text id="status_txt" class="stxt" x="912" y="51">—</text></g>
+  <g id="alarm_banner" class="banner"><rect x="478" y="22" width="364" height="46" rx="10"/><text x="660" y="51">⚠ AHU-304 ALARM ACTIVE</text></g>
+  <rect class="casing" x="286" y="298" width="570" height="164" rx="12"/>
+  <g id="w_oa" class="ab"><g id="d_oa" class="duct off"><path class="under" d="M40 360 H310" style="stroke-width:56px"/><path class="base" d="M40 360 H310" style="stroke-width:56px"/><path class="flow" d="M40 360 H310"/></g></g><g id="w_ra" class="ab"><g id="d_rc" class="duct off"><path class="under" d="M330 150 V360" style="stroke-width:44px"/><path class="base" d="M330 150 V360" style="stroke-width:44px"/><path class="flow" d="M330 150 V360"/></g><path id="rc_fade" class="eafade" d="M330 172 V282" style="stroke-width:44px;stroke:url(#grcf)"/><g id="d_ra" class="duct off"><path class="under" d="M1080 150 H308" style="stroke-width:44px"/><path class="base" d="M1080 150 H308" style="stroke-width:44px"/><path class="flow" d="M1080 150 H308"/></g></g><g id="w_mx" class="ab"><g id="d_mx" class="duct off"><path class="under" d="M308 360 H800" style="stroke-width:56px"/><path class="base" d="M308 360 H800" style="stroke-width:56px"/><path class="flow" d="M308 360 H800"/></g></g><g id="w_sa" class="ab"><g id="d_sa" class="duct off"><path class="under" d="M798 360 H1080" style="stroke-width:56px"/><path class="base" d="M798 360 H1080" style="stroke-width:56px"/><path class="flow" d="M798 360 H1080"/></g></g><text class="lbl" x="44" y="326">OA</text><text class="lbl" x="1076" y="120" style="text-anchor:end">RA</text><text class="lbl" x="1076" y="326" style="text-anchor:end">SA</text><g class="zone"><rect x="1088" y="100" width="96" height="310" rx="12"/><text class="zt" x="1136" y="124">Space</text></g><g id="dmp_oa" class="dmp d0"><rect class="dfr" x="98" y="334" width="44" height="52" rx="3"/><line class="bl" x1="108" y1="347" x2="108" y2="373"/><line class="bl" x1="120" y1="347" x2="120" y2="373"/><line class="bl" x1="132" y1="347" x2="132" y2="373"/></g><text class="dl" x="120" y="324" style="text-anchor:middle">OA damper</text><text id="oa_val" class="dv" x="120" y="406" style="text-anchor:middle">—</text><g id="dmp_ra" class="dmp d0"><rect class="dfr" x="304" y="231" width="52" height="48" rx="3"/><line class="bl" x1="317" y1="241" x2="343" y2="241"/><line class="bl" x1="317" y1="255" x2="343" y2="255"/><line class="bl" x1="317" y1="269" x2="343" y2="269"/></g><text class="dl" x="364" y="253">RA damper</text><text id="ra_val" class="dv" x="364" y="271">—</text><g id="filt" class="filt"><rect class="fbody" x="426" y="330" width="28" height="60" rx="3"/><path class="pleat" d="M440 330 L447 337.5 L433 345.0 L447 352.5 L433 360.0 L447 367.5 L433 375.0 L447 382.5 L433 390.0"/></g><text class="ctag" x="440" y="408">Filter</text><text id="filt_val" class="cval" x="440" y="424"></text><g transform="translate(-345 0)"><g id="coil0" class="coil heat off"><rect class="cbody" x="524" y="332.0" width="32" height="56" rx="3"/><path class="tube" d="M528 338.0 H552"/><path class="tube" d="M528 349.0 H552"/><path class="tube" d="M528 360.0 H552"/><path class="tube" d="M528 371.0 H552"/><path class="tube" d="M528 382.0 H552"/><path class="zig" d="M540 332.0 L546 339.0 L534 346.0 L546 353.0 L534 360.0 L546 367.0 L534 374.0 L546 381.0 L534 388.0"/></g><text class="ctag" x="540" y="406.0">HC</text><text id="coil0_val" class="cval" x="540" y="422.0">—</text><text class="csub" x="540" y="436.0">Heating · Steam</text></g><g id="coil1" class="coil cool off"><rect class="cbody" x="614" y="332.0" width="32" height="56" rx="3"/><path class="tube" d="M618 338.0 H642"/><path class="tube" d="M618 349.0 H642"/><path class="tube" d="M618 360.0 H642"/><path class="tube" d="M618 371.0 H642"/><path class="tube" d="M618 382.0 H642"/><path class="zig" d="M630 332.0 L636 339.0 L624 346.0 L636 353.0 L624 360.0 L636 367.0 L624 374.0 L636 381.0 L624 388.0"/></g><text class="ctag" x="630" y="406.0">CC</text><text id="coil1_val" class="cval" x="630" y="422.0">—</text><text class="csub" x="630" y="436.0">Cooling · CHW</text>
+  <g id="sf" class="fan stop">
+    <g transform="translate(800 360) scale(0.545)">
+      <ellipse class="shadow" cx="-12" cy="92" rx="96" ry="6"/>
+      
+      <rect class="base" x="-100" y="62" width="176" height="8" rx="2"/>
+      <path class="spring" d="M-80 70 l6 3 l-12 3 l12 3 l-12 3 l12 3 l-6 3"/><path class="spring" d="M-30 70 l6 3 l-12 3 l12 3 l-12 3 l12 3 l-6 3"/><path class="spring" d="M50 70 l6 3 l-12 3 l12 3 l-12 3 l12 3 l-6 3"/>
+      <rect class="base" x="-104" y="88" width="184" height="5" rx="2"/>
+      
+      <rect class="motor" x="-92" y="22" width="48" height="36" rx="6"/>
+      <g class="mfins"><line x1="-86" y1="27" x2="-86" y2="53"/><line x1="-81" y1="27" x2="-81" y2="53"/><line x1="-76" y1="27" x2="-76" y2="53"/><line x1="-71" y1="27" x2="-71" y2="53"/><line x1="-66" y1="27" x2="-66" y2="53"/><line x1="-61" y1="27" x2="-61" y2="53"/><line x1="-56" y1="27" x2="-56" y2="53"/><line x1="-51" y1="27" x2="-51" y2="53"/></g>
+      <rect class="mbell" x="-92" y="24" width="5" height="32" rx="2"/><rect class="mbell" x="-49" y="24" width="5" height="32" rx="2"/>
+      <rect class="tbox" x="-78" y="12" width="18" height="10" rx="2"/>
+      <circle class="led" cx="-69" cy="17" r="3"/>
+      <path class="mfoot" d="M-88 58 V62 M-50 58 V62"/>
+      
+      <path class="belt" d="M-68 36 L-4 0"/>
+      <circle class="pulley" cx="-68" cy="38" r="6"/>
+      
+      <path class="hous" d="M-41 -53 C-8 -74 36 -53 47 -20 C54 1 46 27 29 42 C11 59 -25 59 -48 38 C-70 18 -73 -17 -55 -43 Q-49 -49 -41 -53 Z"/>
+      <path class="outlet" d="M30 -50 H62 V-8 H46"/>
+      <rect class="flange" x="60" y="-54" width="7" height="50" rx="1.5"/>
+      <path class="hshade" d="M-49 -36 C-61 -5 -59 20 -40 36 Q-13 56 19 40"/>
+      <path class="hhi" d="M-39 -49 Q-1 -65 30 -38"/>
+      <path class="leg" d="M-40 44 V62 M30 42 V62"/>
+      
+      <circle class="ring" r="44"/><circle class="ring2" r="38"/>
+      <circle class="eye" r="33"/>
+      <g class="wheel"><circle class="shroud" r="30"/><path transform="rotate(0)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(30)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(60)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(90)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(120)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(150)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(180)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(210)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(240)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(270)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(300)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><path transform="rotate(330)" d="M4 -9 C7 -16 6 -23 1 -29 L5 -29.5 C11 -23 12 -15 8 -8 Z"/><circle class="hub" r="9"/><circle class="hub2" r="3.5"/></g>
+      <circle class="bolt" cx="40.0" cy="0.0" r="2"/><circle class="bolt" cx="28.3" cy="28.3" r="2"/><circle class="bolt" cx="-0.0" cy="40.0" r="2"/><circle class="bolt" cx="-28.3" cy="28.3" r="2"/><circle class="bolt" cx="-40.0" cy="-0.0" r="2"/><circle class="bolt" cx="-28.3" cy="-28.3" r="2"/><circle class="bolt" cx="0.0" cy="-40.0" r="2"/><circle class="bolt" cx="28.3" cy="-28.3" r="2"/>
+      <rect class="plate" x="-36" y="-70" width="34" height="11" rx="2"/>
+    </g>
+    <text class="ftag" x="800" y="424.1818181818182">SF-304</text><text id="sf_st" class="fst" x="800" y="437.1818181818182">—</text><text id="sf_info" class="finfo" x="800" y="450.1818181818182">—</text>
+  </g><path class="sig" d="M264 332 V283"/><g id="tt_dat" class="inst"><circle cx="264" cy="261" r="22"/><line x1="242" y1="261" x2="286" y2="261"/><text class="itag" style="font-size:10px" x="264" y="256">TT</text><text class="inum" style="font-size:9px" x="264" y="276">OA TEMP</text></g><g class="vbox"><rect x="42" y="235" width="190" height="58" rx="8"/><text class="vlbl" style="font-size:10px;text-anchor:middle" x="137" y="251">Outdoor Air Temp After Steam Coil</text><text id="dat_val" class="vval" style="font-size:16px;text-anchor:middle" x="137" y="273">—</text></g><path class="sig" d="M65 388 V448"/><g id="tt_oat" class="inst"><circle cx="65" cy="470" r="22"/><line x1="43" y1="470" x2="87" y2="470"/><text class="itag" style="font-size:10px" x="65" y="465">TT</text><text class="inum" style="font-size:9px" x="65" y="485">OAT</text></g><g class="vbox"><rect x="25" y="500" width="124" height="46" rx="8"/><text class="vlbl" style="font-size:11px;text-anchor:middle" x="87" y="517">Outdoor air</text><text id="oat_val" class="vval" style="font-size:16px;text-anchor:middle" x="87" y="538">—</text></g><path class="sig" d="M380 388 V504"/><g id="tt_mat" class="inst"><circle cx="380" cy="526" r="22"/><line x1="358" y1="526" x2="402" y2="526"/><text class="itag" style="font-size:10px" x="380" y="521">TT</text><text class="inum" style="font-size:9px" x="380" y="541">MAT</text></g><g class="vbox"><rect x="406" y="506" width="124" height="46" rx="8"/><text class="vlbl" style="font-size:11px;text-anchor:middle" x="468" y="523">Mixed air</text><text id="mat_val" class="vval" style="font-size:16px;text-anchor:middle" x="468" y="544">—</text></g><path class="sig" d="M560 172 V214"/><g id="tt_rat" class="inst"><circle cx="560" cy="236" r="22"/><line x1="538" y1="236" x2="582" y2="236"/><text class="itag" style="font-size:10px" x="560" y="231">TT</text><text class="inum" style="font-size:9px" x="560" y="251">RAT</text></g><g class="vbox"><rect x="586" y="212" width="110" height="46" rx="8"/><text class="vlbl" style="font-size:11px;text-anchor:middle" x="641" y="229">Return air</text><text id="rat_val" class="vval" style="font-size:16px;text-anchor:middle" x="641" y="250">—</text></g><path class="sig" d="M990 388 V430"/><g id="tt_sat" class="inst"><circle cx="990" cy="452" r="22"/><line x1="968" y1="452" x2="1012" y2="452"/><text class="itag" style="font-size:10px" x="990" y="447">TT</text><text class="inum" style="font-size:9px" x="990" y="467">SAT</text></g><g class="vbox"><rect x="860" y="470" width="120" height="46" rx="8"/><text class="vlbl" style="font-size:11px;text-anchor:middle" x="920" y="487">Supply air</text><text id="sat_val" class="vval" style="font-size:16px;text-anchor:middle" x="920" y="508">—</text></g><g class="vbox"><rect x="1000" y="530" width="120" height="46" rx="8"/><text class="vlbl" style="font-size:11px;text-anchor:middle" x="1060" y="547">SAT setpoint</text><text id="satsp_val" class="vval sp" style="font-size:16px;text-anchor:middle" x="1060" y="568">—</text></g><g id="econ_badge" class="badge hide"><rect x="868" y="78" width="140" height="26" rx="13"/><text x="938" y="96">ECONOMIZER</text></g><g id="ovr_badge" class="badge ovr hide"><rect x="1020" y="78" width="152" height="26" rx="13"/><text x="1096" y="96">OVERRIDE / MANUAL</text></g>
+  <g class="legend" transform="translate(30 584)">
+    <line class="lg-c" x1="0" y1="0" x2="26" y2="0"/><line class="lg-h" x1="26" y1="0" x2="52" y2="0"/><text x="60" y="5">Air (cool → warm)</text>
+    <circle class="lg-run" cx="200" cy="0" r="6"/><text x="212" y="5">Fan running</text>
+    <rect class="lg-cool" x="300" y="-6" width="12" height="12" rx="2"/><text x="318" y="5">Cooling</text>
+    <rect class="lg-heat" x="386" y="-6" width="12" height="12" rx="2"/><text x="404" y="5">Heating</text>
+  </g>
+</svg>

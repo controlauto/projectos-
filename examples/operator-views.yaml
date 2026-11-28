@@ -62,3 +62,169 @@ views:
         entities:
           - sensor.da_water_level
           - sensor.da_water_level_avg_10m
+  - title: AHU-411
+    path: ahu411
+    cards:
+      - type: entities
+        title: Status
+        show_header_toggle: false
+        entities:
+          - entity: binary_sensor.building_400_ahu411_control_permitted
+            name: Control permissive
+          - entity: binary_sensor.building_400_ahu411_supply_fan_proof
+            name: Fan proof
+          - entity: binary_sensor.building_400_ahu411_economizer_active
+            name: Economizer active
+      - type: history-graph
+        title: Air temperatures
+        hours_to_show: 6
+        entities:
+          - entity: sensor.building_400_ahu411_mat
+            name: Mixed air
+          - entity: sensor.building_400_ahu411_sat
+            name: Supply air
+          - entity: sensor.building_400_ahu411_space_average_temperature
+            name: Space average
+      - type: history-graph
+        title: Damper commands
+        hours_to_show: 6
+        entities:
+          - entity: sensor.building_400_ahu411_oad_command
+            name: Outdoor air
+          - entity: sensor.building_400_ahu411_return_damper_command
+            name: Return air
+  - title: AHU-503
+    path: ahu503
+    cards:
+      - type: entities
+        title: Status
+        show_header_toggle: false
+        entities:
+          - entity: sensor.ahu503_ahu503_fault_code
+            name: Controller fault code
+          - entity: binary_sensor.ahu503_ahu503_sf_feedback
+            name: Supply fan proof
+          - entity: binary_sensor.ahu503_ahu503_rf_feedback
+            name: Return fan proof
+          - entity: binary_sensor.ahu503_ahu503_chw_available
+            name: Chilled water available
+          - entity: sensor.ahu503_final_fdd_status
+            name: Diagnostic status
+      - type: history-graph
+        title: Supply control
+        hours_to_show: 6
+        entities:
+          - entity: sensor.ahu503_ahu503_sat_degf
+            name: Supply air
+          - entity: sensor.ahu503_ahu503_sat_sp_effective_degf
+            name: Effective setpoint
+          - entity: sensor.ahu503_ahu503_mat_degf
+            name: Mixed air
+      - type: history-graph
+        title: Deck outputs
+        hours_to_show: 6
+        entities:
+          - entity: sensor.ahu503_ahu503_cold_deck_output
+            name: Cold deck
+          - entity: sensor.ahu503_ahu503_hot_deck_output
+            name: Hot deck
+  - title: HX-503
+    path: hx503
+    cards:
+      - type: entities
+        title: Status
+        show_header_toggle: false
+        entities:
+          - entity: sensor.hx503_active_pump
+            name: Active pump
+          - entity: binary_sensor.hx503_pump_1_command
+            name: P1 command
+          - entity: binary_sensor.hx503_pump_1_feedback
+            name: P1 feedback
+          - entity: binary_sensor.hx503_pump_2_command
+            name: P2 command
+          - entity: binary_sensor.hx503_pump_2_feedback
+            name: P2 feedback
+          - entity: sensor.hx503_steam_valve_position
+            name: Steam valve indication
+      - type: history-graph
+        title: Water temperatures
+        hours_to_show: 6
+        entities:
+          - entity: sensor.hx503_supply_temperature
+            name: Supply
+          - entity: sensor.hx503_return_temperature
+            name: Return
+          - entity: sensor.hx503_calculated_supply_setpoint
+            name: Calculated target
+  - title: RTU-406
+    path: rtu406
+    cards:
+      - type: entities
+        title: Status
+        show_header_toggle: false
+        entities:
+          - entity: binary_sensor.cv406_cooling_valve_return_reset_cv406_modbus_supply_mb10
+            name: Supply Modbus status
+          - entity: binary_sensor.cv406_cooling_valve_return_reset_cv406_modbus_return_mb11
+            name: Return Modbus status
+          - entity: sensor.cv406_cooling_valve_return_reset_cv406_valve
+            name: Valve output
+      - type: history-graph
+        title: Air temperatures
+        hours_to_show: 6
+        entities:
+          - entity: sensor.cv406_cooling_valve_return_reset_cv406_supply_air_temp
+            name: Supply air
+          - entity: sensor.cv406_cooling_valve_return_reset_cv406_return_air_temp
+            name: Return air
+          - entity: sensor.cv406_cooling_valve_return_reset_cv406_sat_setpoint
+            name: Supply target
+      - type: history-graph
+        title: Relative humidity
+        hours_to_show: 6
+        entities:
+          - entity: sensor.cv406_cooling_valve_return_reset_cv406_supply_humidity
+            name: Supply
+          - entity: sensor.cv406_cooling_valve_return_reset_cv406_return_humidity
+            name: Return
+  - title: HX-601
+    path: hx601
+    cards:
+      - type: entities
+        title: Status
+        show_header_toggle: false
+        entities:
+          - entity: sensor.hx601_pid_heat_exchanger_hx601_valve_open
+            name: Valve output
+      - type: history-graph
+        title: Loop response
+        hours_to_show: 6
+        entities:
+          - entity: sensor.hx601_pid_heat_exchanger_hx601_temperature
+            name: Measured temperature
+          - entity: sensor.hx601_pid_heat_exchanger_hx601_setpoint
+            name: Setpoint
+  - title: Exterior lighting
+    path: exterior-lighting
+    cards:
+      - type: entities
+        title: Status
+        show_header_toggle: false
+        entities:
+          - entity: binary_sensor.parking_lot_lights_on
+            name: Inferred lighting state
+          - entity: sensor.parkinglot_fdd_code
+            name: Fault code
+          - entity: sensor.parking_lot_lights_power_factor
+            name: Power factor
+      - type: history-graph
+        title: Phase real power
+        hours_to_show: 6
+        entities:
+          - entity: sensor.parking_lot_lights_real_power_a_kw
+            name: Phase A
+          - entity: sensor.parking_lot_lights_real_power_b_kw
+            name: Phase B
+          - entity: sensor.parking_lot_lights_real_power_c_kw
+            name: Phase C
