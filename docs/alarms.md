@@ -1,4 +1,4 @@
-# HA BMS – Chappaqua Crossing | Alarm matrix
+# HA BMS | Alarm matrix
 
 | Equipment and condition | Assertion | Recovery or operator interpretation |
 | --- | --- | --- |

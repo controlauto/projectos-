@@ -1,4 +1,4 @@
-# HA BMS – Chappaqua Crossing | Operator views
+# HA BMS | Operator views
 
 The Overview dashboard has building views for 300, 400, 500 and 600, plus equipment and plant views. The separate Perimeter Heat dashboard has a floorplan view. The examples below use the point names found in the saved equipment graphics.
 

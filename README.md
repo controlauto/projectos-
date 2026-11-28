@@ -1,4 +1,4 @@
-# HA BMS – Chappaqua Crossing
+# HA BMS
 
 Home Assistant gives building operators a supervisory view of commercial air handlers, heat exchangers and central plant equipment. An operator can start on a building overview, open an equipment graphic and compare the requested operation with measured feedback. A pump command, motor current and a change in water temperature each answer a different question.
 

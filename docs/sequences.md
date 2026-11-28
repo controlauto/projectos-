@@ -1,4 +1,4 @@
-# HA BMS – Chappaqua Crossing | Sequences of operation
+# HA BMS | Sequences of operation
 
 ### AHU-304 occupancy request
 
