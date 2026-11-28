@@ -1,47 +1,64 @@
-# Illustrative entity IDs. Map each point before using this dashboard.
-title: Building operations
+title: HA BMS Operations
 views:
-  - title: Air handler
-    path: air-handler
+  - title: AHU-304
+    path: ahu304
     cards:
       - type: entities
-        title: Operating status
+        title: AHU-304 status
+        show_header_toggle: false
         entities:
-          - binary_sensor.example_fan_requested
-          - binary_sensor.example_fan_proven
+          - binary_sensor.t3bb_controller_online
+          - binary_sensor.t3bb_a304_fan_proof
+          - sensor.ahu304_fan_current
+          - sensor.ahu304_oa_damper
+          - sensor.ahu304_heating_valve
+          - sensor.ahu304_cooling_valve
       - type: history-graph
-        title: Process history
+        title: AHU-304 process history
         hours_to_show: 6
         entities:
-          - sensor.example_supply_air_temperature
-          - sensor.example_supply_air_target
-          - sensor.example_mixed_air_temperature
-  - title: Heat exchanger
-    path: heat-exchanger
+          - sensor.ahu304_outdoor_air_temperature
+          - sensor.ahu304_return_air_temperature
+          - sensor.ahu304_mixed_air_temperature
+          - sensor.ahu304_supply_air_temperature
+          - sensor.ahu304_sat_effective_setpoint
+  - title: HX-404
+    path: hx404
     cards:
       - type: entities
-        title: Operating status
+        title: HX-404 status
+        show_header_toggle: false
         entities:
-          - binary_sensor.example_pump_requested
-          - binary_sensor.example_pump_proven
+          - type: simple-entity
+            entity: switch.da_out1
+          - sensor.da_hx_pump_1_current
+          - binary_sensor.da_hx_pump_ct_proof
+          - type: simple-entity
+            entity: number.da_out7
+          - binary_sensor.da_hx_high_supply_temperature
       - type: history-graph
-        title: Process history
+        title: HX-404 process history
         hours_to_show: 6
         entities:
-          - sensor.example_water_supply_temperature
-          - sensor.example_water_supply_target
-          - sensor.example_water_return_temperature
-  - title: Tank monitor
-    path: tank-monitor
+          - sensor.da_hx_supply_setpoint
+          - sensor.da_in_7
+          - sensor.da_in_6
+  - title: DA Tank
+    path: da-tank-monitor
     cards:
       - type: entities
-        title: Operating status
+        title: DA Tank status
+        show_header_toggle: false
         entities:
-          - binary_sensor.example_level_high
-          - binary_sensor.example_level_signal_invalid
+          - binary_sensor.da_sensor_failure
+          - binary_sensor.da_level_low_low
+          - binary_sensor.da_level_low
+          - binary_sensor.da_level_high
+          - binary_sensor.da_level_high_high
+          - sensor.da_feed_tank_dp
       - type: history-graph
-        title: Process history
+        title: DA Tank process history
         hours_to_show: 6
         entities:
-          - sensor.example_tank_level_percent
-          - sensor.example_tank_filtered_level_percent
+          - sensor.da_water_level
+          - sensor.da_water_level_avg_10m
